@@ -11,7 +11,7 @@ class TestPdfQuotationImport(TransactionCase):
     @classmethod
     def setUpClass(cls):
         super().setUpClass()
-        cls.sample_dir = '/Users/mbaconsultings/Work/proyectos/Simplifica T/subir-cotizaciones'
+        cls.sample_dir = os.path.join(os.path.dirname(__file__), 'sample_pdfs')
         cls.pdf_54345 = os.path.join(cls.sample_dir, '54345.pdf')
         cls.pdf_54346 = os.path.join(cls.sample_dir, '54346.pdf')
 
